@@ -1,0 +1,142 @@
+.select-container {
+    background: radial-gradient(circle,rgba(238, 174, 202, 0.54) 0%, rgba(148, 187, 233, 1) 100%);
+      text-align: center;
+}
+
+.text {
+    font-size: 3vw;
+    /* margin-top: 1vw; */
+    font-family: 'Times New Roman', Times, serif;
+    color: darkgreen;
+    font-weight: 700;
+    -webkit-text-stroke: 1px blue;
+}
+
+hr {
+    background-color: darkblue;
+    height: 3px;
+    width: 75%;
+}
+
+.text-2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 500;
+    margin: 1vw;
+    /* color: indianred; */
+    font-size: 2vw;
+    text-shadow: 2px 2px 4px rgb(128, 128, 245);
+}
+
+.option {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+input {
+    margin-top: 1vw;
+    width: 20vw;
+    height: 4vh;
+    font-size: 3vw;
+    color: brown;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 5px;
+}
+
+.Buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1vw;
+}
+
+.button-selector {
+    width: 10vw;
+    height: 7vh;
+    color: darkblue;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 2vw;
+    background-color: lightgrey;
+    flex: 1 1 calc(33.33% - 20px);
+    /* Adjusts for 3 boxes per row, considers gap */
+    box-sizing: border-box;
+    /* Includes padding and border in element's total width/height */
+    margin: 10px;
+}
+
+@media only screen and (max-width: 932px) {
+
+    .quiz-selection-container {
+        height: 90vh;
+    }
+
+    .text {
+        font-size: 5vw;
+        font-weight: 800;
+    }
+
+    .text-2 {
+        margin: 1vw;
+        font-size: 4vw;
+    }
+
+    input {
+        margin-top: 1vw;
+        width: 35vw;
+        font-size: 4vw;
+        height: 5vh;
+    }
+
+    .button-selector {
+        font-size: 2.3vw;
+        width: 13vw;
+        height: 7vh;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+    .quiz-selection-container {
+        height: 90vh;
+    }
+
+    .text {
+        font-size: 6vw;
+        font-weight: 800;
+    }
+
+    .text-2 {
+        margin: 1vw;
+        font-size: 35px;
+    }
+
+    input {
+        margin-top: 1vw;
+        width: 40vw;
+        font-size: 5vw;
+        height: 5vh;
+    }
+
+    .button-selector {
+        font-size: 3.5vw;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .text {
+        font-size: 7vw;
+        font-weight: 800;
+    }
+
+    .text-2 {
+        margin: 1vw;
+        font-size: 30px;
+    }
+
+    .button-selector {
+        font-size: 4vw;
+    }
+}

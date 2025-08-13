@@ -1,0 +1,30 @@
+.main {
+    display: flex;
+    flex-direction: row;
+    justify-content:  space-around;
+}
+.logo{
+    font-size: 4vw;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 800;
+    color: indigo;
+}
+.buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 2vw;
+  justify-content: right;
+}
+
+.btn {
+  text-decoration: none;
+  /* list-style-type: none; */
+  font-size: 2vw;
+   font-family: 'Times New Roman', Times, serif;
+   color: white;
+   font-weight: 500;
+}
+
+ul {
+  list-style-type: none;
+}

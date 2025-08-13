@@ -1,0 +1,122 @@
+.Main-card {
+  /* width: 100%; */
+  display: flex;
+  /* flex-direction:row ; */
+  flex-wrap: wrap;
+  padding: 2vw;
+  gap: 2vw;
+}
+
+.logo {
+  font-size: 4vw;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: 800;
+  color: indigo;
+}
+
+.card {
+  width: 24vw;
+  height: 36vh;
+  border: 1px solid black;
+  border-radius: 15px;
+  text-align: left;
+  margin: 19px;
+  padding: 11px;
+  box-shadow: 5px 10px #a59696;
+  transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  /* Moves the card up by 5 pixels on hover */
+  /* Or translateX(5px) for horizontal movement, etc. */
+}
+
+.card-img {
+  object-position: center;
+  object-fit: cover;
+}
+
+.card-dis {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1.3vw;
+  color: black;
+  padding-left: 10px;
+
+}
+
+.card-title {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 2vw;
+  color: black;
+  padding-bottom: 5px;
+  padding-left: 10px;
+}
+
+.cat-hr {
+    background-color:black;
+    height: 3px;
+    width: 15%;
+}
+
+@media only screen and (max-width: 1000px) {
+  .card {
+    width: 23vw;
+    height: 36vh;
+  }
+  .card-dis {
+    font-size: 1.8vw;
+  }
+  .card-title {
+    font-size: 2.8vw;
+    color: black;
+
+  }
+}
+
+@media only screen and (max-width: 832px){
+  .card {
+    width: 30vw;
+    height: 36vh;
+  }
+  .card-dis {
+    font-size: 2.3vw;
+  }
+  .card-title {
+    font-size: 3.5vw;
+    color: black;
+
+  }
+}
+
+@media only screen and (max-width: 532px){
+  .card {
+    width: 36vw;
+    margin:11px;
+    height: 36vh;
+  }
+  .card-dis {
+    font-size: 3vw;
+  }
+  .card-title {
+    font-size: 4.3vw;
+    color: black;
+
+  }
+}
+
+@media only screen and (max-width: 482px){
+  .card {
+    width: 35vw;
+    margin:11px;
+    height: 36vh;
+  }
+  .card-dis {
+    font-size: 3.2vw;
+  }
+  .card-title {
+    font-size: 4vw;
+    color: black;
+
+  }
+}

@@ -1,0 +1,43 @@
+.container {
+     /* background-image: linear-gradient(140deg, #EADEDB 0%, #BC70A4 50%, #BFD641 75%); */
+background: radial-gradient(circle,rgba(238, 174, 202, 0.54) 0%, rgba(148, 187, 233, 1) 100%);
+      text-align: center;
+}
+
+.text {
+    font-size: 3vw;
+    margin-top: 1vw;
+    font-family: 'Times New Roman', Times, serif;
+    color: darkgreen;
+    font-weight: 700;
+    -webkit-text-stroke: 1px blue;
+}
+
+.NN{
+    width: 15vw;
+    height: 9vh;
+    border-radius: 6px;
+    background-color: darkblue;
+    color: white;
+    font-size: 2vw;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+hr {
+    background-color: darkblue;
+    height: 3px;
+    width: 75%;
+}
+
+.text-2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 500;
+    margin: 1vw;
+    /* color: black; */
+    font-size: 2vw;
+    text-shadow: 2px 2px 4px rgb(8, 8, 148);
+}
+
+/* @media only screen and (max-width: 950px){
+
+} */
